@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Search Typeahead</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <h1>Search Typeahead</h1>
+
+    <div class="ranking">
+      <span>Ranking</span>
+      <label><input type="radio" name="mode" value="basic" checked /> Basic</label>
+      <label><input type="radio" name="mode" value="recency" /> Recency aware</label>
+    </div>
+
+    <div class="search">
+      <input id="search-input" type="text" placeholder="Start typing a search query" autocomplete="off" />
+      <button id="search-button">Search</button>
+      <ul id="suggestions" class="suggestions hidden"></ul>
+    </div>
+
+    <p id="status" class="status"></p>
+
+    <section class="trending">
+      <h2>Trending searches</h2>
+      <ol id="trending-list"></ol>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
