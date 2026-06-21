@@ -1,0 +1,19 @@
+{
+  "name": "search-typeahead",
+  "version": "1.0.0",
+  "description": "Search typeahead system with prefix suggestions, distributed caching, trending searches, and batched writes",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "seed": "node data/download_dataset.js",
+    "seed:offline": "node data/generate_dataset.js",
+    "benchmark": "node scripts/benchmark.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "redis": "^4.7.0"
+  }
+}

@@ -1,0 +1,4 @@
+node_modules/
+data/queries.csv
+*.log
+.DS_Store
